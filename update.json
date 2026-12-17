@@ -1,0 +1,7 @@
+{
+  "versionCode": 5,
+  "versionName": "2.3.0",
+  "apk": "Streamix-2.3.0.apk",
+  "sha256": "aa00e1cd845d4276c3a285a1cf922f19b60588e68998c0ffad6691118c5a2185",
+  "notes": "Streamix lit maintenant le manifeste de mise à jour à la racine du dépôt public."
+}
