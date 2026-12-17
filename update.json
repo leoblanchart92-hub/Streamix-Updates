@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "2.4.0",
-  "apk": "Streamix-2.4.0.apk",
-  "sha256": "31e89e8b82100b09bb61fcd0a974cc2a2e64dd1a9e647e79dcbaef728b5b11ed",
-  "notes": "Modification du systeme de carrousel a l'ecran principal"
+  "versionCode": 7,
+  "versionName": "2.5.0",
+  "apk": "Streamix-2.5.0.apk",
+  "sha256": "1e0900c95e4dc233d5524bc4e75c12bd1c638b9d4eadf79ca3cc8520f9e6aed9",
+  "notes": "La vérification utilise maintenant l’empreinte de l’APK fournie par GitHub."
 }
