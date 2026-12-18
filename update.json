@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "2.5.0",
-  "apk": "Streamix-2.5.0.apk",
+  "versionCode": 8,
+  "versionName": "2.5.1",
+  "apk": "Streamix-2.5.1.apk",
   "sha256": "1e0900c95e4dc233d5524bc4e75c12bd1c638b9d4eadf79ca3cc8520f9e6aed9",
-  "notes": "La vérification utilise maintenant l’empreinte de l’APK fournie par GitHub."
+  "notes": "Amelioration globals des performances et outils d'application"
 }
