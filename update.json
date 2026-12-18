@@ -1,7 +1,1 @@
-{
-  "versionCode": 9,
-  "versionName": "2.5.2",
-  "apk": "Streamix-2.5.2.apk",
-  "sha256": "760597439048cc2ee87b9d5bb4a3b894e06f1cb76d8ca7c41c12564800e48320",
-  "notes": "Detection de mise a jour"
-}
+{"versionCode":9,"versionName":"2.5.2","apk":"Streamix-2.5.2.apk","sha256":"72a6c2e196ba1eef7d104358ab086efc8b1a8b2ce417cca7d583f11c50ce57e5","notes":"Detection de mise a jour"}
